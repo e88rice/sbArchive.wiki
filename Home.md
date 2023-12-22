@@ -11,7 +11,7 @@
 이에 팀 암행어사는 누구나 쉽게 이용할 수 있고 외국어 간판의 실태를 전 국민이 기록하고 열람할 수 있는, 지도 기반 외국어 간판 아카이빙 사이트를 기획했습니다.
 
 <br></br>
-[암행어사 홈페이지](http://sbarchive-env.eba-ndqmnphy.ap-northeast-2.elasticbeanstalk.com/) | [노션](https://www.notion.so/12c4a9b16b3d465984ddd7f2c4af36f1)
+[암행어사 홈페이지](http://sbarchive-env.eba-ndqmnphy.ap-northeast-2.elasticbeanstalk.com/) | [노션](https://pepper-bug-8ea.notion.site/12c4a9b16b3d465984ddd7f2c4af36f1)
 
 <br></br>
 ***
@@ -21,16 +21,16 @@
 - 암행어사의 사용자는 외국어 간판을 촬영해 아카이빙할 수 있고, 지도 api를 사용해 전국에 있는 외국어 간판 실태를 한눈에 파악할 수 있습니다.
 - 지역명이나 가게 이름을 검색해 특정 지역이나 가게의 외국어 간판 등록 여부를 알 수 있습니다.
 
-🖥 [전체 구현 기능](https://www.notion.so/6e814f3eef7e4fc09b8267c37c6b6a88)<br>
-✨ [주요 기능](https://www.notion.so/e5094d036eb84d728abc222ade812a6f)<br>
+🖥 [전체 구현 기능](https://pepper-bug-8ea.notion.site/6e814f3eef7e4fc09b8267c37c6b6a88)<br>
+✨ [주요 기능](https://pepper-bug-8ea.notion.site/e5094d036eb84d728abc222ade812a6f)<br>
 <br></br>
 ***
 <br></br>
 
 ### 03 기획 및 설계
-🛠️ [기술 스택](https://www.notion.so/5c4c88419f3947ab96a1464461d683dc)<br>
-📋 [API/URI 명세서](https://www.notion.so/API-URI-080e237dbd3a493d8c39384311219d8b)<br>
-📐 [ERD/와이어프레임](https://www.notion.so/ERD-67885fe63b79472687674f13f735b9ee)
+🛠️ [기술 스택](https://pepper-bug-8ea.notion.site/5c4c88419f3947ab96a1464461d683dc)<br>
+📋 [API/URI 명세서](https://pepper-bug-8ea.notion.site/API-URI-080e237dbd3a493d8c39384311219d8b)<br>
+📐 [ERD/와이어프레임](https://pepper-bug-8ea.notion.site/ERD-67885fe63b79472687674f13f735b9ee)
 
 <br></br>
 ***
@@ -40,15 +40,15 @@
 <br></br>
 > 프로젝트 시작 전, 보다 **원활한 소통**을 위해 메서드 및 css 클래스의 네이밍 규칙과 깃허브 커밋 메시지 규칙을 사전에 정해 놓고 프로젝트에 들어갔습니다. 또, 구글 시트를 이용해 백로그를 작성함으로써 **실시간으로 작업 현황을 공유**할 수 있었고, 각자의 작업에 대한 히스토리를 파악할 수 있었기에 작업 능률을 올릴 수 있었습니다.
 
-✏️ [Naming 규칙](https://www.notion.so/Naming-f85bb572aa964789aa9f260161d29a43)<br>
-✉️ [GitHub 규칙](https://www.notion.so/GitHub-afa9df87062c409aaf985a13770c6b27)<br>
+✏️ [Naming 규칙](https://pepper-bug-8ea.notion.site/Naming-f85bb572aa964789aa9f260161d29a43)<br>
+✉️ [GitHub 규칙](https://pepper-bug-8ea.notion.site/GitHub-afa9df87062c409aaf985a13770c6b27)<br>
 📊 [백로그](https://docs.google.com/spreadsheets/d/16BPLcEgEacKBwCuZ5VlsKBpzpl2ZyNHb5E2schrr4O0/edit#gid=0)
 
 <br></br>
 ***
 <br></br>
 ### 04 팀 암행어사
-🧑‍💻 [팀원 소개](https://www.notion.so/c863bfe161dd4b678a9f8fd68f222a94)
+🧑‍💻 [팀원 소개](https://pepper-bug-8ea.notion.site/c863bfe161dd4b678a9f8fd68f222a94)
 <br></br>
 <table>
 <tr>
